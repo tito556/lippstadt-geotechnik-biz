@@ -1,0 +1,43 @@
+# Geotechnik — Lippstadt
+
+> Geotechnical engineering services in Lippstadt, Deutschland.
+
+## Services
+- [Anker](https://lippstadt.geotechnik.biz/anker/)
+- [Aushub](https://lippstadt.geotechnik.biz/aushub/)
+- [Aushub Monitoring](https://lippstadt.geotechnik.biz/aushub-monitoring/)
+- [Bodenplatten](https://lippstadt.geotechnik.biz/bodenplatten/)
+- [Bodenverbesserung](https://lippstadt.geotechnik.biz/bodenverbesserung/)
+- [Boschungsstabilitat](https://lippstadt.geotechnik.biz/boschungsstabilitat/)
+- [Cbr Strasse](https://lippstadt.geotechnik.biz/cbr-strasse/)
+- [Cpt Versuch](https://lippstadt.geotechnik.biz/cpt-versuch/)
+- [Erdbebenisolierung](https://lippstadt.geotechnik.biz/erdbebenisolierung/)
+- [Flexibler Belag](https://lippstadt.geotechnik.biz/flexibler-belag/)
+- [Geophysik](https://lippstadt.geotechnik.biz/geophysik/)
+- [Grundungen](https://lippstadt.geotechnik.biz/grundungen/)
+- [Hange](https://lippstadt.geotechnik.biz/hange/)
+- [In Situ Durchlassigkeit](https://lippstadt.geotechnik.biz/in-situ-durchlassigkeit/)
+- [Labor](https://lippstadt.geotechnik.biz/labor/)
+- [Labor In Situ](https://lippstadt.geotechnik.biz/labor-in-situ/)
+- [Pfahle](https://lippstadt.geotechnik.biz/pfahle/)
+- [Sandkegel Dichte](https://lippstadt.geotechnik.biz/sandkegel-dichte/)
+- [Schottersaulen](https://lippstadt.geotechnik.biz/schottersaulen/)
+- [Schurfgruben](https://lippstadt.geotechnik.biz/schurfgruben/)
+- [Seismik](https://lippstadt.geotechnik.biz/seismik/)
+- [Seismische Refraktion](https://lippstadt.geotechnik.biz/seismische-refraktion/)
+- [Spt Bohrung](https://lippstadt.geotechnik.biz/spt-bohrung/)
+- [Starrer Belag](https://lippstadt.geotechnik.biz/starrer-belag/)
+- [Strassenbau](https://lippstadt.geotechnik.biz/strassenbau/)
+- [Stutzmauern](https://lippstadt.geotechnik.biz/stutzmauern/)
+- [Tiefe Aushube](https://lippstadt.geotechnik.biz/tiefe-aushube/)
+- [Triaxialversuch](https://lippstadt.geotechnik.biz/triaxialversuch/)
+- [Untersuchung](https://lippstadt.geotechnik.biz/untersuchung/)
+- [Verflussigung](https://lippstadt.geotechnik.biz/verflussigung/)
+- [Weichbodentunnel](https://lippstadt.geotechnik.biz/weichbodentunnel/)
+
+## Contact
+- Website: https://lippstadt.geotechnik.biz/
+
+## About
+This site provides geotechnical engineering services in Lippstadt, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
